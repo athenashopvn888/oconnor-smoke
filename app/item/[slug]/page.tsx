@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import { CATEGORY_CONFIG, type ItemProduct } from "../../lib/products";
 import { getItemData } from "../../lib/itemData";
@@ -156,6 +157,7 @@ export default async function ItemPage({
         <Navbar />
 
         <div className={styles.content}>
+          <SixRedLeafTopBanner />
           {/* Breadcrumb */}
           <nav className={styles.breadcrumb}>
             <Link href="/">Home</Link>

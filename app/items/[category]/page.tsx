@@ -5,6 +5,7 @@ import fs from "fs";
 import path from "path";
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import CategoryCoreBanners from "../../components/CategoryCoreBanners";
 import Footer from "../../components/Footer";
 import SafeImage from "../../components/SafeImage";
@@ -85,10 +86,12 @@ export default async function ItemsCategoryPage({
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryJsonLd) }} />
     <main className={styles.main}>
       <Navbar />
+      {coreKind && <SixRedLeafTopBanner />}
       {coreKind && <CategoryCoreBanners kind={coreKind} storeName="O'Connor Smoke Cannabis" weedHref="/exotic" vapeHref="/items/vapes" cigaretteHref="/items/cigarettes" />}
 
       {/* Hero Banner */}
       <section style={{ width: "100%", overflow: "hidden", marginTop: "92px", marginBottom: "24px" }}>
+        {!coreKind && <SixRedLeafTopBanner />}
         {config.banner && bannerExists && !coreKind ? (
           <img
             src={config.banner}

@@ -5,6 +5,7 @@ import fs from "fs";
 import path from "path";
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import { SEO_PAGES, getSeoPageBySlug } from "../../lib/seoPages";
 import { TIER_CONFIG } from "../../lib/products";
@@ -60,6 +61,7 @@ export default async function SeoLandingPage({
       {/* Banner Image */}
       {page.banner && bannerExists && (
         <section className={styles.bannerSection}>
+          <SixRedLeafTopBanner />
           <img
             src={page.banner}
             alt={page.h1}
@@ -67,6 +69,7 @@ export default async function SeoLandingPage({
           />
         </section>
       )}
+      {!(page.banner && bannerExists) && <SixRedLeafTopBanner />}
 
       {/* Hero */}
       <section className={styles.hero}>

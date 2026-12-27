@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import Footer from "../components/Footer";
 import styles from "./contact.module.css";
 
@@ -26,6 +27,7 @@ export default function ContactPage() {
 
       {/* ── Hero ── */}
       <section className={styles.hero} style={{ paddingTop: "92px" }}>
+        <SixRedLeafTopBanner />
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 20px" }}>
           <img src="/banners/08_Contact_Us.webp" alt="Contact Us" style={{ width: "100%", height: "auto", display: "block", borderRadius: "var(--radius-lg)" }} />
         </div>

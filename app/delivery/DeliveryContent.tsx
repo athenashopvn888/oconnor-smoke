@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import Footer from "../components/Footer";
 import styles from "./delivery.module.css";
 
@@ -32,6 +33,7 @@ export default function DeliveryContent() {
     <main className={styles.main}>
       <Navbar />
       <div className={styles.content}>
+        <SixRedLeafTopBanner />
         <h1 className={styles.pageTitle}>
           Delivery <span className={styles.highlight}>Coming Soon</span>
         </h1>

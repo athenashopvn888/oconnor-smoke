@@ -4,6 +4,7 @@ import Link from "next/link";
 import fs from "fs";
 import path from "path";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import CategoryCoreBanners from "../components/CategoryCoreBanners";
 import Footer from "../components/Footer";
 import FlowerCard from "../components/FlowerCard";
@@ -95,11 +96,13 @@ export default async function TierPage({
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(tierJsonLd) }} />
     <main className={styles.main}>
       <Navbar />
+      {isCoreWeedTier && <SixRedLeafTopBanner />}
       {isCoreWeedTier && <CategoryCoreBanners kind="weed" storeName="O'Connor Smoke Cannabis" weedHref="/exotic" vapeHref="/items/vapes" cigaretteHref="/items/cigarettes" />}
 
       {/* ── Banner Image (standalone, no overlay text) ── */}
       {bannerExists && !isCoreWeedTier && (
         <section className={styles.bannerSection}>
+          <SixRedLeafTopBanner />
           <img
             src={config.banner}
             alt={`${config.name} Cannabis Flower — ${config.tagline}`}
@@ -107,6 +110,7 @@ export default async function TierPage({
           />
         </section>
       )}
+      {!bannerExists && !isCoreWeedTier && <SixRedLeafTopBanner />}
 
       {/* ── Hero Content BELOW banner ── */}
       <section

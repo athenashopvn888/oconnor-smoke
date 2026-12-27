@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useCallback } from "react";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import ScreenLock from "../../components/ScreenLock";
 
@@ -284,6 +285,7 @@ export default function FlappyBudPage() {
           paddingBottom: 40,
         }}
       >
+        <SixRedLeafTopBanner />
         <h1
           style={{
             fontFamily: "var(--font-display)",

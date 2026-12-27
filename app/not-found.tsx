@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Navbar from "./components/Navbar";
+import SixRedLeafTopBanner from "./components/SixRedLeafTopBanner";
 import Footer from "./components/Footer";
 
 export default function NotFound() {
@@ -17,6 +18,7 @@ export default function NotFound() {
           textAlign: "center",
         }}
       >
+        <SixRedLeafTopBanner />
         <span style={{ fontSize: 64, marginBottom: 16 }}>🔥</span>
         <h1
           style={{

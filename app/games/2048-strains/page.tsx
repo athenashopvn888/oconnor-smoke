@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback, useRef } from "react";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import ScreenLock from "../../components/ScreenLock";
 
@@ -197,6 +198,7 @@ export default function Game2048Page() {
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
+        <SixRedLeafTopBanner />
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 900, marginBottom: 4, color: "white" }}>🔢 2048 Strains</h1>
         <p style={{ fontSize: 13, color: "var(--text-secondary)", marginBottom: 8 }}>Merge tiers: Budget → AA → AAA+ → Premium → Exotic!</p>
 

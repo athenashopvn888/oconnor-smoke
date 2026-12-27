@@ -2,6 +2,7 @@
 import Link from "next/link";
 import styles from "./GBPLandingPage.module.css";
 import { gbpLocation } from "../lib/gbp-location";
+import SixRedLeafTopBanner from "./SixRedLeafTopBanner";
 
 // Dictionary mapping category names to their respective paths
 const categoryLinks: { [key: string]: string } = {
@@ -77,6 +78,7 @@ export function GBPLandingPage() {
 
   return (
     <div className={styles.container}>
+      <SixRedLeafTopBanner />
       {/* Schema Injection */}
       <script
         type="application/ld+json"

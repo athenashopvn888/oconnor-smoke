@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import { getGuidesByLane, type GuideLane } from "../lib/guideRegistry";
 import styles from "./guides-index.module.css";
 
@@ -43,6 +44,7 @@ export default function GuidesPage() {
       <Navbar />
       <article>
         <header className={styles.hero}><div className={styles.shell}>
+          <SixRedLeafTopBanner />
           <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Guides</span></nav>
           <span className={styles.eyebrow}>O&apos;Connor Smoke name guides</span>
           <h1>Guides | O&apos;Connor Smoke Cannabis</h1>
