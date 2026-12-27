@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback } from "react";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import ScreenLock from "../../components/ScreenLock";
 
@@ -106,6 +107,7 @@ export default function MemoryMatchPage() {
       <ScreenLock />
 
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", minHeight: "100vh", paddingTop: 90, paddingBottom: 40, padding: "90px 16px 40px" }}>
+        <SixRedLeafTopBanner />
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 900, marginBottom: 8, color: "white" }}>🃏 Memory Match</h1>
         <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 4 }}>
           Match the strains! Learn while you play.

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound, unstable_rethrow } from "next/navigation";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import { loadFleetArticles, mergeArticleLinks } from "../lib/fleet/articles";
 import { FLEET_ARTICLES_PATH, FLEET_ORIGIN, FLEET_STORE_NAME } from "../lib/fleet/config";
 import { GUIDE_REGISTRY } from "../lib/guideRegistry";
@@ -43,6 +44,7 @@ export default async function ArticlesPage() {
   return (
     <>
       <Navbar />
+      <SixRedLeafTopBanner />
       <main>
         <h1>Articles</h1>
         <ul>

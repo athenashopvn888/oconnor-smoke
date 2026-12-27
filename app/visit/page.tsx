@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import Footer from "../components/Footer";
 import styles from "../hours/seo.module.css";
 
@@ -52,6 +53,7 @@ export default function VisitPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Navbar />
       <div className={styles.content}>
+        <SixRedLeafTopBanner />
         <nav className={styles.crumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Visit &amp; Directions</span></nav>
         <p className={styles.kicker}>Directions · Adults 19+</p>
         <h1 className={styles.title}>Visit O&apos;Connor Smoke Cannabis</h1>

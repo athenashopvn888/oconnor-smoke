@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Footer from "./Footer";
 import Navbar from "./Navbar";
+import SixRedLeafTopBanner from "./SixRedLeafTopBanner";
 import styles from "./GBPLandingPage.module.css";
 
 export type AreaIntentPageProps = {
@@ -19,6 +20,7 @@ export function AreaIntentPage({ eyebrow, h1, addressLine, intro, sections = [],
     <>
       <Navbar />
       <main className={styles.main}>
+        <SixRedLeafTopBanner />
         <section className={styles.hero}>
           <p className={styles.eyebrow}>{eyebrow}</p>
           <h1>{h1}</h1>

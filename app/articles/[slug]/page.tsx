@@ -3,6 +3,7 @@ import { notFound, unstable_rethrow } from "next/navigation";
 import Footer from "../../components/Footer";
 import FleetArticleView from "../../components/fleet/FleetArticleView";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import { loadFleetArticles, type FleetArticle } from "../../lib/fleet/articles";
 import { FLEET_ARTICLES_PATH, FLEET_ORIGIN } from "../../lib/fleet/config";
 import { GUIDE_REGISTRY } from "../../lib/guideRegistry";
@@ -42,6 +43,7 @@ export default async function FleetArticlePage({ params }: { params: Promise<{ s
   return (
     <>
       <Navbar />
+      <SixRedLeafTopBanner />
       <main>
         <FleetArticleView article={article} />
       </main>

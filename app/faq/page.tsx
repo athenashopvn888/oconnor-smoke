@@ -1,6 +1,7 @@
 import { cigaretteSafeContent } from "../lib/siteConfig";
 import type { Metadata } from "next";
 import Navbar from "../components/Navbar";
+import SixRedLeafTopBanner from "../components/SixRedLeafTopBanner";
 import Footer from "../components/Footer";
 import styles from "./faq.module.css";
 
@@ -88,6 +89,7 @@ export default function FAQPage() {
 
         {/* FAQ Banner */}
         <section style={{ width: "100%", overflow: "hidden", marginTop: "92px" }}>
+          <SixRedLeafTopBanner />
           <img
             src="/banners/07_FAQ.webp"
             alt="OCONNOR SMOKE FAQ — Your Questions Answered"

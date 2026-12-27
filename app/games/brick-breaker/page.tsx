@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useCallback } from "react";
 import Navbar from "../../components/Navbar";
+import SixRedLeafTopBanner from "../../components/SixRedLeafTopBanner";
 import Footer from "../../components/Footer";
 import ScreenLock from "../../components/ScreenLock";
 
@@ -309,6 +310,7 @@ export default function BrickBreakerPage() {
       <ScreenLock />
 
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", minHeight: "100vh", paddingTop: 80, paddingBottom: 40 }}>
+        <SixRedLeafTopBanner />
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 900, marginBottom: 8, color: "white" }}>🧱 Brick Breaker 420</h1>
         <p style={{ fontSize: 14, color: "var(--text-secondary)", marginBottom: 20 }}>
           High Score: <span style={{ color: "#fbbf24", fontWeight: 700 }}>{highScore}</span>
