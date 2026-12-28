@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { useSixRedLeafBannerConfig } from "./useSixRedLeafBannerConfig";
 import styles from "./SixRedLeafTopBanner.module.css";
 
 const DESKTOP_SRC = "/images/sixredleaf-delivery-desktop.webp";
@@ -23,9 +24,10 @@ export default function SixRedLeafTopBanner() {
   const bannerRef = useRef<HTMLElement>(null);
   const [navClearance, setNavClearance] = useState<number | null>(null);
   const hideOnTvBoard = isTvBoardPath(pathname);
+  const srl = useSixRedLeafBannerConfig();
 
   useEffect(() => {
-    if (hideOnTvBoard) return;
+    if (hideOnTvBoard || !srl.visible) return;
     const banner = bannerRef.current;
     const nav = document.getElementById("main-nav");
     if (!banner || !nav) {
@@ -56,9 +58,9 @@ export default function SixRedLeafTopBanner() {
       resizeObserver.disconnect();
       window.removeEventListener("resize", updateClearance);
     };
-  }, [hideOnTvBoard, pathname]);
+  }, [hideOnTvBoard, pathname, srl.visible]);
 
-  if (hideOnTvBoard) return null;
+  if (hideOnTvBoard || !srl.visible) return null;
 
   return (
     <aside
@@ -70,7 +72,7 @@ export default function SixRedLeafTopBanner() {
     >
       <a
         className={styles.link}
-        href="https://sixredleaf.com/delivery"
+        href={srl.href}
         target="_blank"
         rel="sponsored noopener noreferrer"
         aria-label="SixRedLeaf Smoke Shop - Native Smoke Delivery (Sponsored)"
@@ -78,7 +80,7 @@ export default function SixRedLeafTopBanner() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className={`${styles.image} ${styles.desktop}`}
-          src={DESKTOP_SRC}
+          src={srl.desktopImage ?? DESKTOP_SRC}
           alt={IMAGE_ALT}
           width={1440}
           height={480}
@@ -86,7 +88,7 @@ export default function SixRedLeafTopBanner() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className={`${styles.image} ${styles.mobile}`}
-          src={MOBILE_SRC}
+          src={srl.mobileImage ?? MOBILE_SRC}
           alt={IMAGE_ALT}
           width={800}
           height={800}
