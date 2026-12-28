@@ -345,6 +345,24 @@ export default function HomePage({ contentBanners }: { contentBanners?: Resolved
         </div>
       </section>
 
+      {showCigarettes ? (
+        <section className={styles.seoSection}>
+          <div className={styles.container}>
+            <div className={styles.seoPanel}>
+              <h2 className={styles.seoPanelTitle}>Native Cigarettes Near Woodbine &amp; O&apos;Connor</h2>
+              <p className={styles.seoPanelText}>
+                Walk in at 132 O&apos;Connor Dr Unit B, near Woodbine Ave and Parkview Hills, for sealed packs and cartons. Open 24 hours daily. Adults 19+.
+              </p>
+              <p className={styles.seoPanelText}>
+                <Link href="/native-cigarettes-woodbine-oconnor" className={styles.storeLink}>
+                  Native cigarettes near Woodbine &amp; O&apos;Connor
+                </Link>
+              </p>
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* -- CLIENT-SIDE GOOGLE REVIEWS SHOWCASE -- */}
       <section className={styles.reviewsSection}>
         <div className={styles.container}>
