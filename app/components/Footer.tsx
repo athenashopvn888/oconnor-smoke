@@ -66,6 +66,7 @@ export default function Footer() {
               <Link href="/info/york-weed-dispensary">East York Dispensary</Link>
               <Link href="/info/cheap-weed-york">Cheap Weed East York</Link>
               {showCigarettes ? (<Link href="/info/native-cigarettes-york">Native Cigarettes</Link>) : null}
+              {showCigarettes ? (<Link href="/native-cigarettes-woodbine-oconnor">Native Cigarettes Woodbine &amp; O&apos;Connor</Link>) : null}
               <Link href="/weed-delivery-east-york">East York Delivery</Link>
               <Link href="/weed-delivery-scarborough">Scarborough Delivery</Link>
               <Link href="/weed-dispensary-east-york">East York Walk-In Store</Link>
