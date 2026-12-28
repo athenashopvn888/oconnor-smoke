@@ -4,11 +4,12 @@
   min-height: 100vh;
   background: #020617;
   color: #f8fafc;
+  padding-top: 148px;
   padding-bottom: 40px;
 }
 
 .hero {
-  padding: 128px 24px 48px;
+  padding: 28px 24px 48px;
   background:
     radial-gradient(circle at 12% 0%, rgba(168, 85, 247, 0.22), transparent 42%),
     radial-gradient(circle at 88% 20%, rgba(249, 115, 22, 0.14), transparent 36%),
@@ -269,4 +270,10 @@
   padding: 0 18px 16px;
   color: #94a3b8;
   line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 156px;
+  }
 }
