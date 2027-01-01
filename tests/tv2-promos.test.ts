@@ -13,13 +13,11 @@ test("TV2 daytime is fixed to America/Toronto regardless of process timezone", (
   assert.equal(isTv2Daytime(new Date("2026-10-07T21:30:00.000Z")), false);
 });
 
-test("daytime Cigarettes card uses the edibles, concentrates, and pre-rolls collage", () => {
-  assert.deepEqual(getTv2DaytimePromo("CIGARETTES", true, 0), {
-    src: "/banners/tv2-category-collage.png",
-    alt: "Edibles, concentrates, and pre-rolls collage",
-  });
-  assert.equal(getTv2DaytimePromo("CIGARETTES", true, 10_000)?.src, "/banners/tv2-category-collage.png");
-  assert.equal(getTv2DaytimePromo("CIGARETTES", true, 20_000)?.src, "/banners/tv2-category-collage.png");
+test("daytime cigarette slot follows the store switch without a fixed collage", () => {
+  for (const elapsedMs of [0, 10_000, 20_000]) {
+    assert.equal(getTv2DaytimePromo("CIGARETTES", true, elapsedMs), undefined);
+    assert.equal(getCigaretteOfferPromo(true, elapsedMs), undefined);
+  }
   assert.match(getTv2DaytimePromo("VAPES", true)?.alt || "", /Ultimate Cannabis Collection/);
   assert.equal(getTv2DaytimePromo("CIGARETTES", false), undefined);
 });
